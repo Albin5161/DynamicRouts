@@ -1,0 +1,25 @@
+.er-container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #f2f2f2;
+    font-family: Arial, sans-serif;
+}
+
+.er-code {
+    font-size: 2rem;
+    color: #000000;
+}
+
+.er-message {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    color: #000000;
+}
+
+.error-image {
+    width: 300px;
+    margin-bottom: 20px;
+}
